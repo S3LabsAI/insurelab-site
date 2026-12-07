@@ -158,6 +158,11 @@ body{margin:0}
 .il .tier-list{list-style:none;margin:8px 0 0;padding:0;max-width:560px}
 .il .tier-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-top:1px solid var(--border-subtle)}
 .il .hair{height:1px;background:var(--border-subtle);margin:4px 0}
+.il .get{margin-top:8px;max-width:560px}
+.il .get-list{list-style:none;margin:12px 0 0;padding:0}
+.il .get-list li{display:flex;gap:16px;align-items:baseline;padding:10px 0;border-top:1px solid var(--border-subtle)}
+.il .get-list li:first-child{border-top:3px solid var(--border-strong)}
+.il .svc-side .text-link{min-height:32px}
 
 /* Price table */
 .il .table-card{background:var(--surface);border:2px solid var(--border-strong);border-radius:8px;box-shadow:var(--shadow-hard-md);overflow:hidden}
