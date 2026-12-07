@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a call: InsureLab.dev</title>
+<meta name="description" content="Custom software &amp; AI tools for insurance agencies. Nine services, every price published. Websites from $1,495.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" type="image/png" href="assets/insurelab-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Unbounded:wght@400;700;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="il" data-theme="dark">
+<header class="nav">
+<div class="wrap nav-in">
+<a class="brand" href="./" aria-label="InsureLab.dev home">
+<img class="logo logo-dark" src="assets/insurelab-logo-dark.png" alt="InsureLab.dev" width="211" height="56">
+<img class="logo logo-light" src="assets/insurelab-logo-light.png" alt="InsureLab.dev" width="211" height="56">
+</a>
+<nav class="nav-links" aria-label="Main">
+<a class="nav-link" href="services.html">Services</a>
+<a class="nav-link" href="pricing.html">Pricing</a>
+<a class="btn btn-sm" href="contact.html">Book a call →</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="page-head">
+<div class="wrap">
+<div class="meta-row"><span class="label">Contact</span><span class="label muted">Book a call</span></div>
+<h1 class="display-lg">Book a call.</h1>
+<p class="body-lg muted lede">Tell us what you need. We reply with a time to talk and the price that applies.</p>
+</div>
+</section>
+<section>
+<div class="wrap grid12 contact-body">
+<form class="card form-card" action="#" method="post">
+<div class="form-grid">
+<div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required=""></div>
+<div class="field"><label for="f-agency">Agency name</label><input id="f-agency" name="agency" type="text" autocomplete="organization" required=""></div>
+<div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required=""></div>
+<div class="field"><label for="f-phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+<div class="field field-full"><label for="f-service">Service</label>
+<select id="f-service" name="service">
+<option value="Not sure yet">Not sure yet</option>
+<option value="Websites: custom builds and redesigns">Websites: custom builds and redesigns</option>
+<option value="Logo design">Logo design</option>
+<option value="SEO audit and content">SEO audit and content</option>
+<option value="Google Business Profile">Google Business Profile</option>
+<option value="CRM">CRM</option>
+<option value="Other software">Other software</option>
+<option value="Custom tools and reporting">Custom tools and reporting</option>
+<option value="Custom market research">Custom market research</option>
+<option value="Business audits">Business audits</option>
+</select>
+</div>
+<div class="field field-full"><label for="f-msg">What do you need?</label><textarea id="f-msg" name="message" rows="5"></textarea><span class="body-sm muted">A few sentences is enough.</span></div>
+<div class="field-full"><button class="btn btn-primary" type="submit">Send request →</button></div>
+</div>
+</form>
+<aside class="contact-side">
+<div>
+<span class="label muted">What happens next</span>
+<ul class="next-list" style="margin-top: 16px">
+<li><span class="mono-md accent">01</span><span>We read your request.</span></li>
+<li><span class="mono-md accent">02</span><span>We reply with a time for a call.</span></li>
+<li><span class="mono-md accent">03</span><span>You get a written scope and a price before any work starts.</span></li>
+</ul>
+</div>
+<div>
+<span class="label muted">Email</span>
+<p class="h-sm" style="margin-top: 8px">[YOUR EMAIL]</p>
+</div>
+</aside>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap">
+<div class="foot-top">
+<div class="foot-brand">
+<span class="label">Custom software &amp; AI tools for agencies</span>
+<p class="body-sm muted">InsureLab.dev is an InsurePages site.</p>
+</div>
+<nav class="foot-links" aria-label="Footer">
+<a class="nav-link" href="services.html">Services</a>
+<a class="nav-link" href="pricing.html">Pricing</a>
+<a class="nav-link" href="contact.html">Contact</a>
+</nav>
+</div>
+<div class="foot-bottom">
+<span class="label muted">© 2026 InsureLab.dev</span>
+<button class="btn btn-ghost btn-sm" type="button" id="theme-toggle" aria-pressed="false">Light theme</button>
+</div>
+</div>
+</footer>
+<script>
+(function(){var r=document.body,b=document.getElementById('theme-toggle');
+function set(t){r.setAttribute('data-theme',t);if(b){b.textContent=t==='dark'?'Light theme':'Dark theme';b.setAttribute('aria-pressed',t==='light');}}
+var s=null;try{s=localStorage.getItem('il-theme');}catch(e){}
+set(s==='light'?'light':'dark');
+if(b)b.addEventListener('click',function(){var t=r.getAttribute('data-theme')==='dark'?'light':'dark';set(t);try{localStorage.setItem('il-theme',t);}catch(e){}});
+})();
+</script>
+</body>
+</html>
