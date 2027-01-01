@@ -7,145 +7,111 @@
 <meta name="description" content="Custom software &amp; AI tools for insurance agencies. Custom tools, CRMs, research and websites.">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="icon" type="image/png" href="assets/insurelab-mark.png">
+<link rel="apple-touch-icon" href="assets/insurelab-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Unbounded:wght@400;700;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js");</script>
 </head>
-<body class="il" data-theme="dark">
-<header class="nav">
-<div class="wrap nav-in">
-<a class="brand" href="./" aria-label="InsureLab.dev home">
-<img class="logo logo-dark" src="assets/insurelab-logo-dark.png" alt="InsureLab.dev" width="211" height="56">
-<img class="logo logo-light" src="assets/insurelab-logo-light.png" alt="InsureLab.dev" width="211" height="56">
-</a>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+<div class="nav-in">
+<a class="brand" href="./" aria-label="InsureLab.dev home"><picture><source media="(max-width: 560px)" srcset="assets/insurelab-mark.png" width="230" height="230"><img src="assets/insurelab-logo-dark.png" alt="InsureLab.dev" width="151" height="40"></picture></a>
 <nav class="nav-links" aria-label="Main">
 <a class="nav-link" href="services.html">Services</a>
-<a class="nav-link is-active" href="pricing.html" aria-current="page">Pricing</a>
-<a class="btn btn-sm" href="contact.html">Book a call →</a>
+<a class="nav-link is-current" aria-current="page" href="pricing.html">Pricing</a>
+<a class="nav-link nav-cta" href="contact.html">Book a call</a>
 </nav>
 </div>
 </header>
-<main>
-<section class="page-head">
-<div class="wrap">
-<div class="meta-row"><span class="label">Pricing</span><span class="label muted">Nine services</span></div>
-<h1 class="display-lg">Every price, on one page.</h1>
-<p class="body-lg muted lede">The starting price, the typical market price and how each service steps up.</p>
-</div>
+
+<main id="main">
+<section class="phead">
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><span aria-current="page">Services and pricing</span></nav>
+<h1 data-rise><span>Everything your agency needs online,</span> <span>priced up front.</span></h1>
+<p class="plede" data-rise style="--d: .08s">Three areas of work for insurance agencies, each with its starting prices up front. Take one service or stack a few. You own what we build, and there are no long-term contracts.</p>
+<div class="pactions" data-rise style="--d: .14s"><a class="btn btn-main" href="contact.html">Book a call</a></div>
+<div data-rise style="--d: .2s">
+<nav class="seg" aria-label="Pricing by area"><a href="pricing.html" class="is-on" aria-current="page">All</a><a href="pricing-web.html">Web</a><a href="pricing-custom-software.html">Custom software</a><a href="pricing-content-research.html">Content &amp; research</a></nav>
+<p class="pnote">Every price here is a starting price. You get a firm quote before any work begins.</p>
+</div></div>
 </section>
-<section class="pricing-body">
-<div class="wrap">
-<div class="table-card">
-<div class="table-scroll">
-<table class="ptable">
-<thead>
-<tr><th scope="col">Service</th><th scope="col">Starting at</th><th scope="col">Typical market price</th><th scope="col">How it steps up</th></tr>
-</thead>
-<tbody>
-<tr>
-<td><div class="svc-name"><span class="mono-md muted">01</span><span class="h-sm">Custom tools and reporting</span></div></td>
-<td><span class="price accent">$749</span></td>
-<td>$595 to $1,000</td>
-<td>Per dashboard or tool.</td>
-</tr>
-<tr>
-<td><div class="svc-name"><span class="mono-md muted">02</span><span class="h-sm">CRM</span></div></td>
-<td><span class="price accent">$399</span></td>
-<td>$1,500 to $5,000 setup</td>
-<td>Selection $399. Implementation from $1,295.</td>
-</tr>
-<tr>
-<td><div class="svc-name"><span class="mono-md muted">03</span><span class="h-sm">Other software</span></div></td>
-<td><span class="price accent">$399</span></td>
-<td>No like-for-like price</td>
-<td>Selection $399. Implementation from $995.</td>
-</tr>
-<tr>
-<td><div class="svc-name"><span class="mono-md muted">04</span><span class="h-sm">Custom market research</span></div></td>
-<td><span class="price accent">$199</span></td>
-<td>$3,000 to $10,000</td>
-<td>Risk map $199. Expansion study from $1,495.</td>
-</tr>
-<tr>
-<td><div class="svc-name"><span class="mono-md muted">05</span><span class="h-sm">Business audits</span></div></td>
-<td><span class="price accent">$599</span></td>
-<td>$1,200 to $3,200</td>
-<td>Vendor $599. Research $799. Sales $899.</td>
-</tr>
-<tr>
-<td><div class="svc-name"><span class="mono-md muted">06</span><span class="h-sm">Websites: custom builds and redesigns</span></div></td>
-<td><span class="price accent">$1,495</span></td>
-<td>$3,000 to $8,000</td>
-<td>Redesign $1,495. Custom build from $1,995.</td>
-</tr>
-<tr>
-<td><div class="svc-name"><span class="mono-md muted">07</span><span class="h-sm">Logo design</span></div></td>
-<td><span class="price accent">$349</span></td>
-<td>$300 to $2,000</td>
-<td>Fixed price.</td>
-</tr>
-<tr>
-<td><div class="svc-name"><span class="mono-md muted">08</span><span class="h-sm">SEO audit and content</span></div></td>
-<td><span class="price accent">$399</span></td>
-<td>$501 to $750 per audit</td>
-<td>Audit $399. Plan $299. Content from $179/mo.</td>
-</tr>
-<tr>
-<td><div class="svc-name"><span class="mono-md muted">09</span><span class="h-sm">Google Business Profile</span></div></td>
-<td><span class="price accent">$249</span></td>
-<td>$300 to $800 setup</td>
-<td>Setup $249. Reviews from $99/mo.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-<div class="grid12 notes">
-<span class="label muted">Notes</span>
-<div class="notes-body">
-<p class="body-sm muted">Starting at is the lowest price for that service.</p>
-<p class="body-sm muted">A price marked "from" depends on scope. You get that price in writing before any work starts.</p>
-</div>
-</div>
-</div>
+<section class="area" style="--g: var(--yellow)">
+<div class="wrap area-grid"><div class="area-copy rv">
+<p class="kicker"><span class="tile c-yellow" aria-hidden="true"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V88H40V56Z"/></svg></span><code>01</code><span>Web</span><span class="count">4 services</span></p>
+<h2>Get found online, and turn the visit into a quote request.</h2>
+<p>Your website, where it ranks, and the content that keeps both working. Start with a new site, or fix the one you have.</p><a class="more" href="pricing-web.html">See web services <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a></div>
+<article class="pcard beam list rv">
+<ul class="plist"><li><div><strong>Website design &amp; build</strong><span>One of our templates made yours, or 100% custom</span></div>
+<div class="pr"><code>Starting at</code><b>$699</b></div></li>
+<li><div><strong>SEO</strong><span>Audits, SEO + content, and your Google Business Profile</span></div>
+<div class="pr"><code>Starting at</code><b>$249</b></div></li>
+<li><div><strong>Content</strong><span>New insurance pages on your site every month</span></div>
+<div class="pr"><code>Starting at</code><b>$25<small>/mo</small></b></div></li>
+<li><div><strong>Logo design</strong><span>A logo for your agency.</span></div>
+<div class="pr"><code>Fixed price</code><b>$349</b></div></li>
+</ul></article>
+</div></section>
+<section class="area" style="--g: var(--blue)">
+<div class="wrap area-grid"><div class="area-copy rv">
+<p class="kicker"><span class="tile c-blue" aria-hidden="true"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M232,208a8,8,0,0,1-8,8H32a8,8,0,0,1,0-16h8V136a8,8,0,0,1,8-8H72a8,8,0,0,1,8,8v64H96V88a8,8,0,0,1,8-8h32a8,8,0,0,1,8,8V200h16V40a8,8,0,0,1,8-8h40a8,8,0,0,1,8,8V200h8A8,8,0,0,1,232,208Z"/></svg></span><code>02</code><span>Custom software</span><span class="count">3 services</span></p>
+<h2>Software that fits how your agency actually works.</h2>
+<p>The right tools picked, set up and connected, and a custom one built when nothing off the shelf fits. The first conversation is free.</p><a class="more" href="pricing-custom-software.html">See custom software <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a></div>
+<article class="pcard beam list rv">
+<ul class="plist"><li><div><strong>Custom software &amp; tools</strong><span>Quote estimators, client portals, dashboards</span></div>
+<div class="pr"><code>Free consultation · builds</code><b>$399 to $1,000+</b></div></li>
+<li><div><strong>Software selection &amp; CRM</strong><span>The right CRM recommended, then set up for your team</span></div>
+<div class="pr"><code>Starting at</code><b>$299</b></div></li>
+<li><div><strong>Automation</strong><span>Follow-up, reminders and data entry handled for you</span></div>
+<div class="pr"><code>Pricing</code><b>By quote</b></div></li>
+</ul></article>
+</div></section>
+<section class="area" style="--g: var(--lavender)">
+<div class="wrap area-grid"><div class="area-copy rv">
+<p class="kicker"><span class="tile c-lavender" aria-hidden="true"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM96,176a8,8,0,0,0-1.94.24L40,189.75V62.25L95.07,48.48l.93.46Zm120,17.75-55.07,13.77-.93-.46V80a8,8,0,0,0,1.94-.23L216,66.25Z"/></svg></span><code>03</code><span>Content &amp; research</span><span class="count">3 services</span></p>
+<h2>Know your market, then publish for it.</h2>
+<p>Research that shows where the demand is for the lines you write, and monthly content written around what it finds.</p><a class="more" href="pricing-content-research.html">See content and research <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a></div>
+<article class="pcard beam list rv">
+<ul class="plist"><li><div><strong>Market research</strong><span>Your area, your lines and who you are up against</span></div>
+<div class="pr"><code>Typical range</code><b>$299 to $1,000+</b></div></li>
+<li><div><strong>Content</strong><span>Articles and page updates, reviewed by a person</span></div>
+<div class="pr"><code>Starting at</code><b>$25<small>/mo</small></b></div></li>
+<li><div><strong>Business audits</strong><span>An outside audit of your vendors, your research or your sales.</span></div>
+<div class="pr"><code>Starting at</code><b>$599</b></div></li>
+</ul></article>
+</div></section>
+<section class="steps">
+<div class="wrap"><h2>Same three steps, whatever you pick.</h2>
+<ol class="steps-grid">
+<li class="step rv" style="--i: 0"><span class="step-n">01</span><h3>Book a call</h3>
+<p>Tell us what you need and what your agency runs today.</p></li>
+<li class="step rv" style="--i: 1"><span class="step-n">02</span><h3>Get a written scope</h3>
+<p>You see the scope in writing before any work starts.</p></li>
+<li class="step rv" style="--i: 2"><span class="step-n">03</span><h3>We build it</h3>
+<p>We build it and hand it over to you.</p></li>
+</ol></div>
 </section>
+<section class="pcta">
+<div class="wrap"><h2>Not sure where to start?</h2>
+<p>Tell us what is slowing the agency down and we will point you to the right place to start. Straight answer either way.</p>
+<div class="pactions"><a class="btn btn-main" href="contact.html">Book a call</a></div>
+</div></section>
 </main>
-<section class="cta">
-<div class="wrap cta-in">
-<div>
-<span class="label">Next step</span>
-<h2 class="display-lg">Tell us what you need built.</h2>
-</div>
-<a class="btn btn-ink" href="contact.html">Book a call →</a>
-</div>
-</section>
+
 <footer class="foot">
-<div class="wrap">
-<div class="foot-top">
-<div class="foot-brand">
-<span class="label">Custom software &amp; AI tools for agencies</span>
-<p class="body-sm muted">InsureLab.dev is an InsurePages site.</p>
-</div>
+<div class="foot-in">
+<span class="foot-left"><img src="assets/insurelab-mark.png" alt="" width="20" height="20"><span>© 2027 InsureLab.dev</span><span>InsureLab.dev is an InsurePages site.</span></span>
 <nav class="foot-links" aria-label="Footer">
-<a class="nav-link" href="services.html">Services</a>
-<a class="nav-link" href="pricing.html">Pricing</a>
-<a class="nav-link" href="contact.html">Contact</a>
+<a href="services.html">Services</a>
+<a href="pricing.html">Pricing</a>
+<a href="contact.html">Contact</a>
 </nav>
 </div>
-<div class="foot-bottom">
-<span class="label muted">© 2026 InsureLab.dev</span>
-<button class="btn btn-ghost btn-sm" type="button" id="theme-toggle" aria-pressed="false">Light theme</button>
-</div>
-</div>
 </footer>
-<script>
-(function(){var r=document.body,b=document.getElementById('theme-toggle');
-function set(t){r.setAttribute('data-theme',t);if(b){b.textContent=t==='dark'?'Light theme':'Dark theme';b.setAttribute('aria-pressed',t==='light');}}
-var s=null;try{s=localStorage.getItem('il-theme');}catch(e){}
-set(s==='light'?'light':'dark');
-if(b)b.addEventListener('click',function(){var t=r.getAttribute('data-theme')==='dark'?'light':'dark';set(t);try{localStorage.setItem('il-theme',t);}catch(e){}});
-})();
-</script>
+
+<script src="site.js"></script>
 </body>
 </html>
