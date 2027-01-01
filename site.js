@@ -57,12 +57,23 @@
     relay.style.setProperty("--scrolled", progress.toFixed(4));
   }
 
+  /* Back to top. The button shows once the page is scrolled and returns to the top when pressed. */
+  var toTop = document.querySelector(".totop");
+  if (toTop) {
+    toTop.addEventListener("click", function () {
+      scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+      var brand = document.querySelector(".brand");
+      if (brand) brand.focus({ preventScroll: true });
+    });
+  }
+
   var queued = 0;
   function onScroll() {
     if (queued) return;
     queued = requestAnimationFrame(function () {
       queued = 0;
       nav.classList.toggle("is-scrolled", scrollY > 12);
+      if (toTop) toTop.classList.toggle("is-on", scrollY > 200);
       if (!reduce && relay) updateStory();
     });
   }
