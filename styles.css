@@ -577,12 +577,12 @@ a.more:hover svg, a:hover > .more svg { translate: 3px 0; }
   .svc-row li:nth-child(7) { --s: 60px; } .svc-row li:nth-child(8) { --s: 70px; } .svc-row li:nth-child(9) { --s: 66px; }
 }
 
-/* Back to top: a round arrow button that appears once the page is scrolled and returns to the top */
-.totop { position: fixed; right: calc(20px + env(safe-area-inset-right, 0px)); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); z-index: 48; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; background: var(--raised); border: 1px solid var(--line-strong); border-radius: 50%; color: var(--ink); box-shadow: 0 14px 34px -14px rgb(0 0 0 / .9); cursor: pointer; opacity: 0; visibility: hidden; translate: 0 10px; transition: opacity .22s, translate .22s var(--ease), visibility 0s .22s, background .16s, border-color .16s; }
+/* Back to top: a round brand-red arrow button that appears once the page is scrolled and returns to the top */
+.totop { position: fixed; right: calc(20px + env(safe-area-inset-right, 0px)); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); z-index: 48; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; background: var(--red); border: 1px solid transparent; border-radius: 50%; color: var(--on-red); box-shadow: 0 14px 34px -14px rgb(0 0 0 / .9); cursor: pointer; opacity: 0; visibility: hidden; translate: 0 10px; transition: opacity .22s, translate .22s var(--ease), visibility 0s .22s, background .16s, border-color .16s; }
 .totop.is-on { opacity: 1; visibility: visible; translate: 0 0; transition: opacity .22s, translate .22s var(--ease), visibility 0s, background .16s, border-color .16s; }
-.totop:hover { background: #242424; border-color: rgba(255, 248, 235, .34); }
+.totop:hover { background: var(--red-hi); }
 .totop:active { translate: 0 1px; }
-.totop svg { width: 18px; height: 18px; }
+.totop svg { width: 19px; height: 19px; }
 @media (min-width: 901px) { .totop { right: 28px; bottom: 28px; } }
 @media (prefers-reduced-motion: reduce) { .totop, .totop.is-on { transition: none; } }
 @media print { .totop { display: none; } }
