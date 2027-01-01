@@ -20,6 +20,38 @@
       button.setAttribute("aria-pressed", button.getAttribute("aria-pressed") === "true" ? "false" : "true");
     });
   });
+  /* Contact form. There is no form backend yet, so sending opens the visitor's email app with a
+     message to the address in data-mailto, filled in from the fields. */
+  document.querySelectorAll("form[data-mailto]").forEach(function (form) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var to = form.getAttribute("data-mailto");
+      var value = function (name) { return (form.elements[name] && form.elements[name].value || "").trim(); };
+      var lines = [
+        "Name: " + value("name"),
+        "Agency: " + value("agency"),
+        "Email: " + value("email"),
+        "Phone: " + (value("phone") || "not given"),
+        "Service: " + value("service"),
+        "",
+        "What do you need?",
+        (value("message") || "(left blank)").replace(/\r?\n/g, "\r\n")
+      ];
+      var subject = "Call request from " + (value("agency") || value("name"));
+      location.href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\r\n"));
+      var note = form.querySelector(".cform-note");
+      if (note) {
+        note.textContent = "Your email app should open with your request filled in. Press send there to reach us. If nothing opened, email ";
+        var link = document.createElement("a");
+        link.href = "mailto:" + to;
+        link.textContent = to;
+        note.appendChild(link);
+        note.appendChild(document.createTextNode("."));
+        note.classList.add("is-sent");
+      }
+    });
+  });
+
   document.querySelectorAll("form.est").forEach(function (form) {
     form.addEventListener("submit", function (event) { event.preventDefault(); });
   });
@@ -59,6 +91,7 @@
 
   /* Back to top. The button shows once the page is scrolled and returns to the top when pressed. */
   var toTop = document.querySelector(".totop");
+  var foot = document.querySelector(".foot");
   if (toTop) {
     toTop.addEventListener("click", function () {
       scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
@@ -73,7 +106,11 @@
     queued = requestAnimationFrame(function () {
       queued = 0;
       nav.classList.toggle("is-scrolled", scrollY > 12);
-      if (toTop) toTop.classList.toggle("is-on", scrollY > 200);
+      if (toTop) {
+        toTop.classList.toggle("is-on", scrollY > 200);
+        /* Ride above the footer so the button never covers its links. */
+        toTop.style.setProperty("--lift", (foot ? Math.max(0, innerHeight - foot.getBoundingClientRect().top) : 0) + "px");
+      }
       if (!reduce && relay) updateStory();
     });
   }

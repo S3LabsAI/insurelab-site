@@ -13,6 +13,6 @@ Static site for [insurelab.dev](https://insurelab.dev): custom software & AI too
 
 No build step. Deploy the repo root as a static site.
 
-## To do before launch
+## Contact form
 
-- `contact.html`: set the form `action` to a real form endpoint and replace `[YOUR EMAIL]`.
+There is no form backend. `contact.html` shows tom@insurepages.com, and sending the form opens the visitor's email app with a message to that address, filled in from the fields (`site.js`, `form[data-mailto]`). To do: send requests from the site itself so a visitor without an email app can still reach us.
